@@ -14,7 +14,15 @@ def main():
     assert page.locator('#result').inner_text()=='18\u202f351\u202f648,35'
     assert page.locator('#from option').count()==20
     page.screenshot(path='/tmp/aurum_desktop.png',full_page=True)
-    page.select_option('#from','USD');page.select_option('#to','RUB')
+    page.click('#fromTrigger')
+    assert page.locator('#fromOptions [role="option"]').count()==20
+    page.fill('#fromSearch','USD')
+    assert page.locator('#fromOptions [role="option"]').count()==1
+    page.press('#fromSearch','Enter')
+    page.click('#toTrigger')
+    page.fill('#toSearch','Российский')
+    page.locator('#toOptionRUB').click()
+    assert page.locator('#to').input_value()=='RUB' 
     page.fill('#amount','1 000 000,50')
     assert page.locator('#result').inner_text()=='83\u202f500\u202f041,75'
     page.click('#swap')
@@ -32,9 +40,17 @@ def main():
     page.click('[data-page="about"]')
     assert page.locator('#about').is_visible()
     assert page.locator('#aboutTitle').inner_text()=='Искусство точности.'
+    assert 'Виталий Шмулев' in page.locator('.about-author h2').inner_text()
     page.screenshot(path='/tmp/aurum_about.png',full_page=True)
     page.click('[data-page="converter"]')
     assert page.locator('#converter').is_visible()
+    page.click('#openRadar')
+    assert page.locator('.radar-row').count()==20
+    page.fill('#radarSearch','CHF')
+    assert page.locator('.radar-row').count()==1
+    page.locator('.radar-row').click()
+    assert page.locator('#to').input_value()=='CHF'
+    page.click('#openRadar')
     mobile=browser.new_page(viewport={'width':390,'height':844},device_scale_factor=1,is_mobile=True,has_touch=True)
     mobile.route('https://www.cbr-xml-daily.ru/**',lambda route:route.abort())
     mobile.goto((ROOT/'web'/'index.html').as_uri())
