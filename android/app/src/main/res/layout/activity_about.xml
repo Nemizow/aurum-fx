@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/background" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingStart="@dimen/page_horizontal"
+        android:paddingEnd="@dimen/page_horizontal" android:paddingTop="26dp"
+        android:paddingBottom="30dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/backButton" style="@style/Widget.AurumFX.Button"
+            android:layout_width="wrap_content" android:layout_height="48dp"
+            android:text="@string/back_to_converter"/>
+        <ImageView android:layout_width="76dp" android:layout_height="76dp"
+            android:layout_marginTop="22dp" android:src="@drawable/ic_aurum"
+            android:contentDescription="@null"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="15dp" android:text="02  /  ПРОЕКТ"
+            android:textColor="@color/gold" android:textSize="11sp" android:letterSpacing="0.15"
+            android:textStyle="bold"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="7dp" android:text="@string/about_title"
+            android:textColor="@color/cream" android:textSize="35sp" android:fontFamily="serif"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="5dp" android:text="@string/about_subtitle"
+            android:textColor="@color/gold" android:textSize="14sp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="19dp" android:text="@string/about_description"
+            android:textColor="@color/muted" android:textSize="15sp" android:lineSpacingExtra="4dp"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp" app:cardElevation="0dp" app:cardCornerRadius="20dp"
+            app:cardBackgroundColor="@color/surface" app:strokeColor="@color/border"
+            app:strokeWidth="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="18dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="АВТОР РАБОТЫ" android:textColor="@color/gold"
+                    android:textStyle="bold" android:textSize="10sp" android:letterSpacing="0.15"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="9dp" android:text="@string/author_empty_info"
+                    android:textColor="@color/muted" android:textSize="13sp"
+                    android:lineSpacingExtra="3dp"/>
+                <com.google.android.material.textfield.TextInputLayout style="@style/Widget.AurumFX.OutlinedField"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="13dp" android:hint="@string/author_hint">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/authorInput"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="textPersonName|textCapWords" android:maxLength="120"
+                        android:textColor="@color/cream" android:textSize="15sp"/>
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout style="@style/Widget.AurumFX.OutlinedField"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="11dp" android:hint="@string/group_hint">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/groupInput"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="text" android:maxLength="50"
+                        android:textColor="@color/cream" android:textSize="15sp"/>
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout style="@style/Widget.AurumFX.OutlinedField"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="11dp" android:hint="@string/institution_hint">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/institutionInput"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="textCapSentences" android:maxLength="120"
+                        android:textColor="@color/cream" android:textSize="15sp"/>
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.button.MaterialButton android:id="@+id/saveButton"
+                    style="@style/Widget.AurumFX.FilledButton" android:layout_width="match_parent"
+                    android:layout_height="48dp" android:layout_marginTop="13dp"
+                    android:text="@string/save_author"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="23dp" android:text="@string/about_technologies"
+            android:textColor="@color/gold" android:textSize="20sp" android:fontFamily="serif"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="@string/tech_content"
+            android:textColor="@color/cream" android:textSize="14sp" android:lineSpacingExtra="4dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" android:text="@string/about_source"
+            android:textColor="@color/muted" android:textSize="13sp" android:lineSpacingExtra="4dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="@string/version"
+            android:textColor="@color/gold" android:textSize="11sp" android:letterSpacing="0.12"/>
+    </LinearLayout>
+</ScrollView>

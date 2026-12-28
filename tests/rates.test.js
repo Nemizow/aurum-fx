@@ -1,0 +1,15 @@
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const R=require('../web/rates.js');
+const book={entries:{USD:{value:'80.00',nominal:'1'},EUR:{value:'100.00',nominal:'1'},RUB:{value:'1',nominal:'1'},JPY:{value:'50.00',nominal:'100'}}};
+test('millions are exact',()=>assert.equal(R.formatMinor(R.convert(book,'5 000 000,00','USD','EUR'),2),'4\u202f000\u202f000,00'));
+test('identical currencies preserve value',()=>assert.equal(R.convert(book,'123,45','USD','USD'),12345n));
+test('nominal is taken into account',()=>assert.equal(R.convert(book,'1','JPY','RUB'),50n));
+test('reverse rate',()=>assert.equal(R.convert(book,'1','EUR','USD'),125n));
+test('single HALF_UP rounding',()=>assert.equal(R.convert(book,'0.005','USD','USD'),1n));
+test('zero',()=>assert.equal(R.convert(book,'0','USD','EUR'),0n));
+test('reject invalid and negatives',()=>{for(const s of ['-1','1,2,3','hello','1000000000000000','2.1234'])assert.throws(()=>R.parseAmount(s))});
+test('all twenty currencies are available in demo',()=>assert.equal(R.CURRENCIES.length,20));
+test('large amount safe',()=>assert.equal(R.convert(book,'999999999999999.999','USD','USD'),100000000000000000n));
+test('API returns all currencies and rate date',()=>{const v={};for(const c of R.CURRENCIES)if(c.code!=='RUB')v[c.code]={Nominal:1,Value:10,Previous:8};const result=R.fromApi({Date:'2026-12-28T11:30:00+03:00',Valute:v});assert.equal(result.date,'2026-12-28');assert(R.checkBook(result));assert.equal(R.delta(result.entries.USD),2500n)});
+test('bad API data rejected',()=>assert.throws(()=>R.fromApi({Date:'2026-12-28',Valute:{}})));

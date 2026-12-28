@@ -1,0 +1,11 @@
+<resources>
+    <color name="background">#142F29</color>
+    <color name="surface">#1C3B32</color>
+    <color name="surface_deep">#142F29</color>
+    <color name="gold">#C8A667</color>
+    <color name="cream">#F6F5EF</color>
+    <color name="muted">#BACDC4</color>
+    <color name="border">#34594B</color>
+    <color name="gold_dark">#193126</color>
+    <color name="danger">#FFB8AA</color>
+</resources>
