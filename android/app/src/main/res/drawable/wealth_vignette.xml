@@ -1,19 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="320dp" android:height="104dp" android:viewportWidth="320" android:viewportHeight="104">
-    <!-- Abstract decorative banknotes, no resemblance to issued currency. -->
-    <path android:fillColor="#1B4438" android:pathData="M18,46L155,18L270,54L137,84z"/>
-    <path android:strokeColor="#61856A" android:strokeWidth="1.5" android:fillColor="#2C5544" android:pathData="M18,35L155,7L270,43L137,73z"/>
-    <path android:strokeColor="#C8A667" android:strokeWidth="1.3" android:fillColor="#315F4B" android:pathData="M28,34L154,12L257,44L137,67z"/>
-    <path android:strokeColor="#C8A667" android:strokeWidth="1.3" android:fillColor="#00000000" android:pathData="M43,34L154,17L242,44L137,61z"/>
-    <path android:fillColor="#9EA985" android:pathData="M120,35C131,28 151,29 163,36C175,43 171,51 157,54C142,57 124,51 118,45C114,41 116,38 120,35z"/>
-    <path android:strokeColor="#F6F5EF" android:strokeWidth="1.4" android:fillColor="#00000000" android:pathData="M135,37L149,35L151,47L137,49z"/>
-    <path android:strokeColor="#829B70" android:strokeWidth="1.5" android:fillColor="#244E40" android:pathData="M27,62L154,36L269,72L139,100z"/>
-    <path android:strokeColor="#C8A667" android:strokeWidth="1.1" android:fillColor="#39745C" android:pathData="M31,61L154,37L266,72L139,96z"/>
-    <path android:strokeColor="#C8A667" android:strokeWidth="1" android:fillColor="#00000000" android:pathData="M41,62L154,42L256,72L139,91z"/>
-    <path android:fillColor="#D0B276" android:pathData="M228,77a38,13 0,1 0,76,0v9a38,13 0,1 1,-76,0z"/>
-    <path android:fillColor="#EBD09A" android:strokeColor="#8B6B38" android:strokeWidth="1.2" android:pathData="M228,77a38,13 0,1 0,76,0a38,13 0,1 0,-76,0z"/>
-    <path android:strokeColor="#9A7940" android:strokeWidth="1" android:fillColor="#00000000" android:pathData="M237,77a29,8 0,1 0,58,0a29,8 0,1 0,-58,0z"/>
-    <path android:fillColor="#D0B276" android:pathData="M250,55a32,11 0,1 0,64,0v7a32,11 0,1 1,-64,0z"/>
-    <path android:fillColor="#EBD09A" android:strokeColor="#8B6B38" android:strokeWidth="1.2" android:pathData="M250,55a32,11 0,1 0,64,0a32,11 0,1 0,-64,0z"/>
-    <path android:strokeColor="#9A7940" android:strokeWidth="1" android:fillColor="#00000000" android:pathData="M258,55a24,7 0,1 0,48,0a24,7 0,1 0,-48,0z"/>
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp" android:height="124dp" android:viewportWidth="320" android:viewportHeight="124">
+    <!-- discreet luminous green silhouette -->
+    <path android:fillColor="#1889FF96" android:pathData="M25,83L187,17L313,86L174,118z"/>
+    <path android:fillColor="#1189FF96" android:pathData="M35,100L189,45L311,100z"/>
+    <!-- market line, orange trace and registration -->
+    <path android:strokeColor="#526C57" android:strokeWidth="1" android:strokeLineCap="round"
+        android:fillColor="#00000000" android:pathData="M8,92L37,78L57,85L83,64L103,74L126,51"/>
+    <path android:strokeColor="#FF7040" android:strokeWidth="2" android:strokeLineCap="round"
+        android:strokeLineJoin="round" android:fillColor="#00000000" android:pathData="M8,92L37,78L57,85L83,64L103,74L126,51"/>
+    <path android:fillColor="#FF7040" android:pathData="M121,51a5,5 0,1 0,10,0a5,5 0,1 0,-10,0z"/>
+    <path android:strokeColor="#89FF96" android:strokeWidth="1"
+        android:fillColor="#00000000" android:pathData="M6,8h21M6,8v21M312,113h-21M312,113v-21"/>
+    <!-- front metallic ingot: lower face, upper polished face, bevel -->
+    <path android:fillColor="#46534D" android:pathData="M91,90L135,78L204,91L162,116L91,104z"/>
+    <path android:pathData="M91,90L135,64L204,79L162,103z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="91" android:startY="77" android:endX="204" android:endY="97" android:type="linear">
+                <item android:offset="0" android:color="#6D7972"/>
+                <item android:offset="0.26" android:color="#F3F4F3"/>
+                <item android:offset="0.45" android:color="#A5B0AA"/>
+                <item android:offset="0.64" android:color="#DEE4E0"/>
+                <item android:offset="1" android:color="#65736B"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:strokeColor="#EDF3EF" android:strokeWidth="1.2"
+        android:fillColor="#00000000" android:pathData="M93,90L135,66L202,79L162,101z"/>
+    <path android:fillColor="#839189" android:pathData="M162,103L204,79L204,91L162,116z"/>
+    <path android:strokeColor="#89FF96" android:strokeWidth="1.5"
+        android:fillColor="#00000000" android:pathData="M91,103L162,116L204,91"/>
+    <!-- rear ingot -->
+    <path android:fillColor="#56615A" android:pathData="M126,64L171,39L242,53L197,79L126,76z"/>
+    <path android:pathData="M126,64L171,25L242,41L197,67z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="128" android:startY="51" android:endX="240" android:endY="41" android:type="linear">
+                <item android:offset="0" android:color="#9AA49E"/>
+                <item android:offset="0.25" android:color="#F0F3F1"/>
+                <item android:offset="0.49" android:color="#77867C"/>
+                <item android:offset="0.73" android:color="#DDE5E0"/>
+                <item android:offset="1" android:color="#718078"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#89978D" android:pathData="M197,67L242,41L242,53L197,79z"/>
+    <path android:strokeColor="#E3E8E5" android:strokeWidth="1.3"
+        android:fillColor="#00000000" android:pathData="M128,64L171,27L240,41L197,65z"/>
+    <!-- main coin: perspective depth offset, luminous green lower rim -->
+    <path android:fillColor="#2B4B33" android:pathData="M231,11C262,11 287,36 287,67C287,98 262,123 231,123C200,123 175,98 175,67C175,36 200,11 231,11z"/>
+    <path android:pathData="M223,4C254,4 279,29 279,60C279,91 254,116 223,116C192,116 167,91 167,60C167,29 192,4 223,4z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="174" android:startY="7" android:endX="270" android:endY="110" android:type="linear">
+                <item android:offset="0" android:color="#F6FAF7"/>
+                <item android:offset="0.21" android:color="#7A8880"/>
+                <item android:offset="0.37" android:color="#E9EEEA"/>
+                <item android:offset="0.53" android:color="#6E7F73"/>
+                <item android:offset="0.77" android:color="#E4ECE6"/>
+                <item android:offset="1" android:color="#8EFF9D"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:strokeColor="#F4F8F5" android:strokeWidth="1.1" android:fillColor="#00000000"
+        android:pathData="M223,7a53,53 0,1 0,0,106a53,53 0,1 0,0,-106z"/>
+    <path android:pathData="M223,13a47,47 0,1 0,0,94a47,47 0,1 0,0,-94z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="176" android:startY="17" android:endX="270" android:endY="106" android:type="linear">
+                <item android:offset="0" android:color="#1D3125"/>
+                <item android:offset="0.58" android:color="#080F0A"/>
+                <item android:offset="1" android:color="#1C3925"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:strokeWidth="1" android:strokeColor="#89FF96" android:fillColor="#00000000"
+        android:pathData="M223,18a42,42 0,1 0,0,84a42,42 0,1 0,0,-84z"/>
+    <!-- arrow motif rather than a real currency emblem -->
+    <path android:strokeColor="#E5ECE7" android:strokeWidth="6" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000" android:pathData="M198,49h48l-10,-9M248,73h-48l10,9"/>
+    <path android:strokeColor="#89FF96" android:strokeWidth="2" android:strokeLineCap="round"
+        android:fillColor="#00000000" android:pathData="M220,30v9M226,91v-9"/>
+    <path android:fillColor="#FF7040" android:pathData="M281,16h15v4h-15zM287,10h4v16h-4z"/>
 </vector>

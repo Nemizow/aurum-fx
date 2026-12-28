@@ -17,8 +17,8 @@
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
                 android:layout_weight="1" android:paddingStart="11dp" android:orientation="vertical">
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:text="@string/app_name" android:textColor="@color/gold"
-                    android:fontFamily="serif" android:textSize="25sp"/>
+                    android:text="@string/app_name" android:textColor="@color/neon"
+                    android:fontFamily="sans-serif-medium" android:letterSpacing="0.05" android:textSize="24sp"/>
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
                     android:text="@string/app_tagline" android:textColor="@color/muted"
                     android:letterSpacing="0.13" android:textSize="9sp"/>
@@ -31,29 +31,29 @@
 
         <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
             android:layout_marginTop="29dp" android:letterSpacing="0.17"
-            android:text="01  /  ВАЛЮТНЫЙ ТЕРМИНАЛ" android:textColor="@color/gold"
+            android:text="01  /  ВАЛЮТНЫЙ ТЕРМИНАЛ" android:textColor="@color/orange"
             android:textSize="10sp" android:textStyle="bold"/>
         <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
             android:layout_marginTop="9dp" android:text="@string/hero_title"
-            android:fontFamily="serif" android:textSize="33sp" android:textColor="@color/cream"
+            android:fontFamily="sans-serif-black" android:textStyle="bold" android:letterSpacing="-0.035" android:textSize="38sp" android:textColor="@color/cream"
             android:lineSpacingExtra="2dp"/>
         <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
             android:layout_marginTop="7dp" android:text="@string/hero_subtitle"
             android:textColor="@color/muted" android:textSize="14sp"
             android:lineSpacingExtra="3dp"/>
-        <ImageView android:layout_width="match_parent" android:layout_height="87dp"
+        <ImageView android:layout_width="match_parent" android:layout_height="113dp"
             android:layout_marginTop="10dp" android:src="@drawable/wealth_vignette"
-            android:scaleType="fitEnd" android:contentDescription="@null"/>
+            android:scaleType="fitCenter" android:contentDescription="@null"/>
 
         <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent" android:layout_height="wrap_content"
             android:layout_marginTop="23dp" app:cardBackgroundColor="@color/surface"
-            app:cardCornerRadius="22dp" app:cardElevation="0dp" app:strokeColor="@color/border"
+            app:cardCornerRadius="18dp" app:cardElevation="0dp" app:strokeColor="@color/border"
             app:strokeWidth="1dp">
             <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
                 android:orientation="vertical" android:padding="18dp">
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                    android:text="ОБМЕН ВАЛЮТ" android:textColor="@color/gold"
+                    android:text="ОБМЕН ВАЛЮТ" android:textColor="@color/neon"
                     android:textStyle="bold" android:letterSpacing="0.14" android:textSize="11sp"/>
 
                 <com.google.android.material.textfield.TextInputLayout
@@ -119,14 +119,14 @@
                     android:background="@drawable/result_background" android:orientation="vertical"
                     android:padding="17dp" android:layout_marginTop="19dp">
                     <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-                        android:text="@string/result_caption" android:textColor="@color/gold"
+                        android:text="@string/result_caption" android:textColor="@color/neon"
                         android:textSize="10sp" android:letterSpacing="0.11"
                         android:textStyle="bold"/>
                     <TextView android:id="@+id/resultAmount" android:layout_width="match_parent"
                         android:layout_height="wrap_content" android:minHeight="57dp"
-                        android:layout_marginTop="8dp" android:fontFamily="serif"
+                        android:layout_marginTop="8dp" android:fontFamily="sans-serif-medium"
                         android:gravity="center_vertical" android:textColor="@color/cream"
-                        android:textSize="31sp" android:breakStrategy="simple"
+                        android:textSize="34sp" android:breakStrategy="simple"
                         android:accessibilityLiveRegion="polite" android:text="—"/>
                     <TextView android:id="@+id/resultCode" android:layout_width="match_parent"
                         android:layout_height="wrap_content" android:textColor="@color/muted"
@@ -135,7 +135,7 @@
                         android:layout_marginTop="15dp" android:background="@color/border"/>
                     <TextView android:id="@+id/rateText" android:layout_width="match_parent"
                         android:layout_height="wrap_content" android:layout_marginTop="12dp"
-                        android:textStyle="bold" android:textColor="@color/gold"
+                        android:textStyle="bold" android:textColor="@color/neon"
                         android:textSize="14sp" android:text="—"/>
                     <TextView android:id="@+id/inverseRateText" android:layout_width="match_parent"
                         android:layout_height="wrap_content" android:layout_marginTop="5dp"
@@ -152,13 +152,13 @@
         <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent" android:layout_height="wrap_content"
             android:layout_marginTop="16dp" app:cardBackgroundColor="@color/surface"
-            app:cardCornerRadius="20dp" app:cardElevation="0dp" app:strokeColor="@color/border"
+            app:cardCornerRadius="16dp" app:cardElevation="0dp" app:strokeColor="@color/border"
             app:strokeWidth="1dp">
             <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
                 android:orientation="vertical" android:padding="17dp">
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
                     android:text="ИСТОЧНИК КУРСОВ" android:letterSpacing="0.13"
-                    android:textColor="@color/gold" android:textSize="10sp" android:textStyle="bold"/>
+                    android:textColor="@color/orange" android:textSize="10sp" android:textStyle="bold"/>
                 <TextView android:id="@+id/rateStatus" android:layout_width="match_parent"
                     android:layout_height="wrap_content" android:layout_marginTop="7dp"
                     android:textColor="@color/cream" android:textSize="15sp"
@@ -179,6 +179,6 @@
             android:textColor="@color/muted" android:textSize="11sp" android:lineSpacingExtra="3dp"/>
         <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
             android:layout_marginTop="13dp" android:text="@string/version"
-            android:textColor="@color/gold" android:textSize="10sp" android:letterSpacing="0.12"/>
+            android:textColor="@color/silver" android:textSize="10sp" android:letterSpacing="0.12"/>
     </LinearLayout>
 </ScrollView>

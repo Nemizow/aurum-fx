@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">Aurum FX</string>
-    <string name="app_tagline">PRIVATE CURRENCY CONVERTER</string>
-    <string name="hero_title">Капитал без границ.</string>
-    <string name="hero_subtitle">Точный пересчёт валют — от повседневных сумм до миллиардов.</string>
+    <string name="app_tagline">GLOBAL FX TERMINAL</string>
+    <string name="hero_title">Деньги не ждут.</string>
+    <string name="hero_subtitle">20 мировых валют. Мощный расчёт — от центов до миллиардов.</string>
     <string name="about">Об авторах</string>
     <string name="refresh_rates">Обновить курсы</string>
     <string name="input_amount">Сумма</string>
@@ -14,17 +14,19 @@
     <string name="copy_result">Скопировать результат</string>
     <string name="rate_disclaimer">Расчёт по справочному курсу. Комиссии и курс обменного пункта не учитываются. Это учебный проект, а не сервис проведения сделок.</string>
     <string name="about_title">Об авторах</string>
-    <string name="about_subtitle">Aurum FX · курсовой проект</string>
+    <string name="about_subtitle">Aurum FX · курсовой проект · ИСИТ-31</string>
     <string name="about_description">Мобильное приложение для мгновенного пересчёта сумм между мировыми валютами по справочным курсам Банка России. Ввод, выбор валют и реверс выполняются без отдельной кнопки расчёта.</string>
-    <string name="author_hint">ФИО автора</string>
+    <string name="author_hint">ФИО авторов</string>
+    <string name="default_authors">Мария Карпова, Виталий Шмулев</string>
+    <string name="default_group">ИСИТ-31</string>
     <string name="group_hint">Группа</string>
     <string name="institution_hint">Учебное заведение</string>
-    <string name="save_author">Сохранить данные автора</string>
-    <string name="author_saved">Сведения об авторе сохранены на устройстве.</string>
+    <string name="save_author">Сохранить данные авторов</string>
+    <string name="author_saved">Сведения об авторах сохранены на устройстве.</string>
     <string name="about_technologies">Технологии</string>
     <string name="tech_content">Kotlin · XML-разметка · Android ViewBinding · Material Exposed Dropdown Menu · TextWatcher · BigDecimal · HTTPS / XML API Банка России</string>
     <string name="about_source">Источник курсов: Банк России, ежедневные официальные курсы. Офлайн-режим сохраняет последнюю полную выгрузку; до первого обновления доступны явно отмеченные демонстрационные значения.</string>
-    <string name="author_empty_info">Укажите настоящие сведения об авторе перед защитой.</string>
+    <string name="author_empty_info">Авторы проекта — студенты группы ИСИТ-31. При необходимости дополните сведения перед защитой.</string>
     <string name="back_to_converter">←  К конвертеру</string>
     <string name="version">AURUM FX  /  ВЕРСИЯ 1.0</string>
 </resources>

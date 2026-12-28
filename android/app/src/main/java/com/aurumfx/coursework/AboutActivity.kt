@@ -14,8 +14,8 @@ class AboutActivity : AppCompatActivity() {
         binding = ActivityAboutBinding.inflate(layoutInflater)
         setContentView(binding.root)
         val preferences = getSharedPreferences("aurum_fx_author", Context.MODE_PRIVATE)
-        binding.authorInput.setText(preferences.getString("author", "Мария Карпова"))
-        binding.groupInput.setText(preferences.getString("group", ""))
+        binding.authorInput.setText(preferences.getString("author", getString(R.string.default_authors)))
+        binding.groupInput.setText(preferences.getString("group", getString(R.string.default_group)))
         binding.institutionInput.setText(preferences.getString("institution", ""))
         binding.backButton.setOnClickListener { finish() }
         binding.saveButton.setOnClickListener {

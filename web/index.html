@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#122b27">
+  <meta name="theme-color" content="#111416">
   <meta name="description" content="AURUM FX — премиальный учебный валютный конвертер для крупных сумм.">
   <title>AURUM FX — Частный валютный терминал</title>
   <link rel="stylesheet" href="style.css">
@@ -13,7 +13,7 @@
 <body>
   <aside class="rail" aria-label="Основная навигация">
     <a class="brand" href="#converter" aria-label="Aurum FX — главная"><span class="brand-mark">A</span><span>AURUM<span class="brand-small">FX</span></span></a>
-    <div class="rail-caption">PRIVATE CLIENT EDITION</div>
+    <div class="rail-caption">CAPITAL TERMINAL · 01</div>
     <nav>
       <a href="#converter" class="nav-link active" data-page="converter"><span class="nav-icon">⇄</span> Конвертер</a>
       <a href="#about" class="nav-link" data-page="about"><span class="nav-icon">◎</span> Об авторах</a>
@@ -23,7 +23,7 @@
   <main>
     <header class="topbar"><div class="mobile-brand"><span class="brand-mark">A</span> AURUM <span>FX</span></div><div class="breadcrumb"><span>AURUM FX</span><span> / </span><span id="breadcrumb">Терминал</span></div><div class="right-top"><span class="status-pill" id="statusPill"><i></i><span id="statusText">Учебные курсы</span></span><button id="refresh" class="refresh-button" type="button" aria-label="Обновить курсы"><span aria-hidden="true">↻</span> Обновить курс</button></div></header>
     <section id="converter" class="page" aria-labelledby="mainTitle">
-      <div class="hero luxury-hero"><div><div class="eyebrow"><span class="gold-line"></span> GLOBAL CURRENCY EXCHANGE</div><h1 id="mainTitle">Ваш капитал.<br><em>Без границ.</em></h1><p>Мгновенный пересчёт крупных сумм по 20 мировым валютам.</p></div><div class="hero-aside hero-stamp"><span>01 — PRIVATE EXCHANGE</span></div></div>
+      <div class="hero luxury-hero"><div><div class="eyebrow"><span class="gold-line"></span> AURUM FX / GLOBAL EXCHANGE</div><h1 id="mainTitle">Капитал.<br><em>Без границ.</em></h1><p>Мгновенный пересчёт крупных сумм по 20 мировым валютам.</p></div><div class="hero-aside hero-stamp"><span>FX / PRIVATE CLIENT</span></div></div>
       <div class="terminal-grid">
         <section class="panel convert-panel" aria-label="Калькулятор валют">
           <div class="panel-head"><div class="panel-tag"><span class="step-number">01</span> ВАЛЮТНАЯ ОПЕРАЦИЯ</div><span class="tiny-chip">20 валют</span></div>
@@ -49,9 +49,9 @@
       <footer><span>AURUM FX © 2026 · Учебный проект</span><span>Источник обновления: <a href="https://www.cbr-xml-daily.ru/" target="_blank" rel="noopener noreferrer">Курсы ЦБ РФ в XML и JSON, API</a></span></footer>
     </section>
     <section id="about" class="page about hidden" aria-labelledby="aboutTitle">
-      <div class="hero about-hero"><div><div class="eyebrow"><span class="gold-line"></span> AURUM FX / ABOUT</div><h1 id="aboutTitle">Искусство <em>точности.</em></h1><p>Учебный проект о цифровых технологиях в финансовых расчётах.</p></div><div class="hero-aside"><div class="brand-mark big-brand">A</div><span>02 — ABOUT PROJECT</span></div></div>
+      <div class="hero about-hero"><div><div class="eyebrow"><span class="gold-line"></span> AURUM FX / THE PROJECT</div><h1 id="aboutTitle">Искусство <em>точности.</em></h1><p>Учебный проект о цифровых технологиях в финансовых расчётах.</p></div><div class="hero-aside"><div class="brand-mark big-brand">A</div><span>02 — ABOUT PROJECT</span></div></div>
       <div class="about-grid"><section class="panel about-card"><div class="panel-tag"><span class="step-number">01</span> О ПРОЕКТЕ</div><h2>Премиальный валютный конвертер</h2><p>Конвертация между 20 валютами с мгновенным пересчётом, реверсом валют и справочными котировками Банка России. Работает локально, даже без соединения с интернетом.</p><div class="feature-list"><span>20 валют</span><span>Точная арифметика</span><span>Без регистрации</span><span>Обновление котировок</span></div></section>
-      <section class="panel about-card about-author"><div class="panel-tag"><span class="step-number">02</span> АВТОРЫ</div><div class="author-avatar">MK</div><h2>Мария Карпова</h2><p>Автор учебного проекта</p><hr><span>Дисциплина</span><strong>Разработка мобильных приложений</strong><span>Тема</span><strong>Конвертер валют</strong></section>
+      <section class="panel about-card about-author"><div class="panel-tag"><span class="step-number">02</span> АВТОРЫ</div><div class="author-avatars"><div class="author-avatar">МК</div><div class="author-avatar">ВШ</div></div><h2>Мария Карпова<br>Виталий Шмулев</h2><p>Студенты группы ИСИТ-31 · Авторы учебного проекта</p><hr><span>Дисциплина</span><strong>Разработка мобильных приложений</strong><span>Тема</span><strong>Конвертер валют</strong></section>
       <section class="panel about-card"><div class="panel-tag"><span class="step-number">03</span> ТЕХНОЛОГИИ</div><h2>Математика, которой можно доверять</h2><p>Веб-версия использует целочисленную арифметику BigInt без ошибок округления floating point. Нативная Android-версия реализована с ViewBinding, Material Dropdown, TextWatcher и BigDecimal.</p><p>Формула: сумма × курс исходной валюты к RUB ÷ курс целевой валюты к RUB. Округление выполняется один раз, до копеек или младшей единицы целевой валюты.</p></section>
       <section class="panel about-card"><div class="panel-tag"><span class="step-number">04</span> ДАННЫЕ</div><h2>Котировки и офлайн-режим</h2><p>При обновлении загружаются справочные курсы ЦБ РФ через открытый API. В отсутствие связи используются последние сохранённые данные либо явно отмеченные учебные курсы.</p><a class="back-button" href="#converter">Вернуться к конвертеру <span>↗</span></a></section></div>
       <footer><span>AURUM FX © 2026 · Учебный проект</span><span>Не является финансовой рекомендацией</span></footer>

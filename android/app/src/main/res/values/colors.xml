@@ -1,11 +1,13 @@
 <resources>
-    <color name="background">#142F29</color>
-    <color name="surface">#1C3B32</color>
-    <color name="surface_deep">#142F29</color>
-    <color name="gold">#C8A667</color>
-    <color name="cream">#F6F5EF</color>
-    <color name="muted">#BACDC4</color>
-    <color name="border">#34594B</color>
-    <color name="gold_dark">#193126</color>
+    <color name="background">#080B09</color>
+    <color name="surface">#141815</color>
+    <color name="surface_deep">#0D110F</color>
+    <color name="neon">#89FF96</color>
+    <color name="neon_dark">#0B200F</color>
+    <color name="orange">#FF7040</color>
+    <color name="silver">#C5CDCA</color>
+    <color name="cream">#F1F4F2</color>
+    <color name="muted">#A4B2A9</color>
+    <color name="border">#384C3E</color>
     <color name="danger">#FFB8AA</color>
 </resources>
