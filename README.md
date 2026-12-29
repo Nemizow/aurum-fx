@@ -95,5 +95,4 @@ git clone aurum-fx.bundle aurum-fx
 git remote add origin https://github.com/<имя-владельца>/<имя-репозитория>.git
 git push -u origin main
 ```
-Для преподавателя предоставьте доступ к репозиторию либо отправьте архив/HTML. Не публикуйте приватные данные или токены.
 
