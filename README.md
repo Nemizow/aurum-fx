@@ -84,15 +84,4 @@ python tests/browser_test.py
 Расчётное ядро Android: пройдено 18 проверок (`android/tests/smoke.sh`).
 Сборка APK и запускались на эмуляторе
 
-## Git
-
-Локальный исходный проект подготовлен как Git-репозиторий. Чтобы перенести его из файла Git bundle:
-```bash
-git clone aurum-fx.bundle aurum-fx
-```
-Публикация в личном GitHub требует авторизации владельца аккаунта. При создании пустого репозитория можно использовать GitHub Desktop или команды Git:
-```bash
-git remote add origin https://github.com/<имя-владельца>/<имя-репозитория>.git
-git push -u origin main
-```
 
