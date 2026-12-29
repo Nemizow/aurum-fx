@@ -82,7 +82,7 @@ python tests/browser_test.py
 
 Расчётное ядро веб-версии: пройдено 11 из 11 тестов (`node --test tests/rates.test.js`).
 Расчётное ядро Android: пройдено 18 проверок (`android/tests/smoke.sh`).
-Сборка APK и запуск на эмуляторе пока не проверялись.
+Сборка APK и запускались на эмуляторе
 
 ## Git
 
